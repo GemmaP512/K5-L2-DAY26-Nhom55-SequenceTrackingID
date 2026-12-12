@@ -1,36 +1,16 @@
-# Team
+# Nhóm 55 · Lab Day 26
 
-## Thông tin nhóm
+- **Level** L2
+- **Repo** [K5-L2-DAY26-Nhom55-SequenceTrackingID](https://github.com/GemmaP512/K5-L2-DAY26-Nhom55-SequenceTrackingID)
 
-- Tên nhóm:
-- Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+Phân công áp dụng cho cả hai phase và tính cả hai frame đầu, cuối.
 
-## Thành viên
+| STT | Họ tên | MSSV | Frame | File mỗi phase | Vai trò | Báo cáo |
+|---:|---|---|---|---|---|---|
+| 1 | Phạm Trần Anh | 2A202604057 | 0–3 | `1.json` | Trưởng nhóm | [Cá nhân](report/team/2A202604057_PhamTranAnh.md) |
+| 2 | Nguyễn Viết Minh | 2A202604043 | 3–7 | `2.json` | Thành viên | [Cá nhân](report/team/2A202604043_NguyenVietMinh.md) |
+| 3 | Phạm Quang Huy | 2A202604055 | 7–11 | `3.json` | Thành viên | [Cá nhân](report/team/2A202604055_PhamQuangHuy.md) |
+| 4 | Cao Văn Dương | 2A202604056 | 11–16 | `4.json` | Thành viên | [Cá nhân](report/team/2A202604056_CaoVanDuong.md) |
+| 5 | Lê Đức Thanh | 2A202603328 | 16–24 | `5.json` | Thành viên | [Cá nhân](report/team/2A202603328_LeDucThanh.md) |
 
-Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nhân `1.json`, `2.json`... và khúc frame theo [PHOI_HOP.md](PHOI_HOP.md).
-
-| STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
-| --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
-
-*(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
-
-## Cá nhân
-
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
-
-```text
-report/team/<MSSV>_<HoTen>.md
-```
-
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
-
-### <HoVaTen>-<MSSV>
-
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+Các frame chung là 3 (Trần Anh–Minh), 7 (Minh–Huy), 11 (Huy–Dương) và 16 (Dương–Thanh).
